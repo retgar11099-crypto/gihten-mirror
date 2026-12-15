@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://retgar11099-crypto.github.io/gihten-mirror/sitemap.xml
